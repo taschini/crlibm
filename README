@@ -1,4 +1,4 @@
-cr-libm, a portable, efficient, correctly rounded mathematical library.
+cr-libm, a portable, efficient,interesting,helpful correctly rounded mathematical library.
 
 To compile: 
 ./configure; make;
